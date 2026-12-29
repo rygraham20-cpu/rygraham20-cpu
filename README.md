@@ -6,7 +6,27 @@ I'm interested in the decisions people make from business data. A question I kee
 
 My interests include procurement and supply chain analytics, financial technology, AI, automation and software development. I also enjoy exploring computer hardware and the systems that connect it to everyday work.
 
-## Featured work
+## Flagship developer tools
+
+Two Python libraries and command-line tools for checking the evidence behind a successful build. Both use the standard library at runtime. Version 0.1.0 of each passed 17 tests on Linux and Windows in CI.
+
+### [ShardWitness](https://rygraham20-cpu.github.io/shardwitness/) · Test infrastructure
+
+A repeated test can hide an omission. Plan balanced CI jobs from JUnit timings, then check each test against its assigned worker. On a deliberately uneven 20,000-case workload, estimated peak load fell from 45,000 to 15,000 seconds. Planning and reconciliation took a median 0.6175 s. Actual CI speed depends on your suite.
+
+Install the release wheel with `python -m pip install shardwitness-0.1.0-py3-none-any.whl` and run `shardwitness --help`.
+
+[Source](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/tree/projects/shardwitness) · [Release](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/releases/tag/shardwitness-v0.1.0) · [Interactive demo and guide](https://rygraham20-cpu.github.io/shardwitness/) · [Starter issue](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/issues/1)
+
+### [WheelGauge](https://rygraham20-cpu.github.io/wheelgauge/) · Release engineering
+
+Check Python wheels before release. Compare installed modules, data, typing files and command targets across platforms without loading native code. On eight synthetic builds, raw filename comparison counted 140,001 absent file and build pairs in 0.2729 s. Normalization isolated the single missing resource in 0.4010 s.
+
+Install the release wheel with `python -m pip install wheelgauge-0.1.0-py3-none-any.whl` and run `wheelgauge --help`.
+
+[Source](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/tree/projects/wheelgauge) · [Release](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/releases/tag/wheelgauge-v0.1.0) · [Interactive demo and guide](https://rygraham20-cpu.github.io/wheelgauge/) · [Starter issue](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/issues/2)
+
+## Business analytics projects
 
 **[JoinBudget](https://github.com/rygraham20-cpu/joinbudget) · Python, CSV and business analytics**
 
@@ -24,7 +44,7 @@ When is a higher price per unit the cheaper choice? Compare two quotes after who
 - Which parts of an AI-assisted workflow can we check with simple, repeatable tests?
 - What makes a tool easy for a new contributor to understand and maintain?
 
-I use AI assistance for development and documentation. My aim is to make the examples, tests and limitations of each project easy to inspect.
+The flagship tools were developed primarily with AI assistance, including implementation, tests and documentation. My aim is to make the examples, tests and limitations of each project easy to inspect.
 
 ---
 
