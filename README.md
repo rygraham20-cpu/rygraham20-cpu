@@ -6,6 +6,12 @@ I'm interested in the decisions people make from business data. A question I kee
 
 My interests include procurement and supply chain analytics, financial technology, AI, automation and software development. I also enjoy exploring computer hardware and the systems that connect it to everyday work.
 
+## Featured work
+
+**JoinBudget · Python, CSV and business analytics**
+
+A local tool for checking how a data merge affects spending totals. In its synthetic example, a duplicate supplier turns four orders worth $290 into six rows totaling $490. The tool reports repeated spending and unmatched orders separately.
+
 ## What I'm exploring
 
 - How can analysts catch duplicate supplier records before they inflate a spend report?
