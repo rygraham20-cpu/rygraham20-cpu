@@ -8,9 +8,11 @@ My interests include procurement and supply chain analytics, financial technolog
 
 ## Featured work
 
-**JoinBudget · Python, CSV and business analytics**
+**[JoinBudget](https://github.com/rygraham20-cpu/joinbudget) · Python, CSV and business analytics**
 
 A local tool for checking how a data merge affects spending totals. In its synthetic example, a duplicate supplier turns four orders worth $290 into six rows totaling $490. The tool reports repeated spending and unmatched orders separately.
+
+[Try the interactive example](https://rygraham20-cpu.github.io/#demo) · [Read the installation guide](https://github.com/rygraham20-cpu/joinbudget#try-it-in-two-minutes)
 
 ## What I'm exploring
 
