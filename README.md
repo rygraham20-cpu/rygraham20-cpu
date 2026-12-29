@@ -14,6 +14,10 @@ A local tool for checking how a data merge affects spending totals. In its synth
 
 [Try the interactive example](https://rygraham20-cpu.github.io/#demo) · [Read the installation guide](https://github.com/rygraham20-cpu/joinbudget#try-it-in-two-minutes)
 
+**[Pack Compare](https://rygraham20-cpu.github.io/pack-compare/) · JavaScript and procurement**
+
+When is a higher price per unit the cheaper choice? Compare two quotes after whole-pack rounding, order minimums and freight, then see how the result changes with demand. [Source and worked example](https://github.com/rygraham20-cpu/rygraham20-cpu.github.io/tree/main/pack-compare)
+
 ## What I'm exploring
 
 - How can analysts catch duplicate supplier records before they inflate a spend report?
@@ -24,4 +28,4 @@ I use AI assistance for development and documentation. My aim is to make the exa
 
 ---
 
-This repository supplies my GitHub profile. Preview changes in GitHub's Markdown view and check links before proposing an edit. The content is available under the [MIT License](LICENSE).
+[Portfolio](https://rygraham20-cpu.github.io/) · [JoinBudget releases](https://github.com/rygraham20-cpu/joinbudget/releases) · [Profile license](https://github.com/rygraham20-cpu/rygraham20-cpu/blob/main/LICENSE)
